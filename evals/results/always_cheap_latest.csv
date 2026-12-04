@@ -1,0 +1,42 @@
+task_id,expected_answer,answer,expected_tool,tools_used,tool_steps,answer_correct,expected_tool_used,passed,model,input_tokens,output_tokens,latency_ms,cost_usd,error,policy
+calc_add_01,62,62,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,70,1610.47,0.00011972,,always_cheap
+calc_subtract_01,69,The result is **69**.,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,86,733.92,0.00012548,,always_cheap
+calc_multiply_01,391,The product of 17 and 23 is 391.,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,105,992.29,0.00013232,,always_cheap
+calc_divide_01,25,The result of dividing 125 by 5 is **25**.,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,84,861.74,0.00012476,,always_cheap
+calc_add_02,24,The result of adding 10 and 14 is **24**.,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,110,926.76,0.00013412,,always_cheap
+calc_multiply_02,81,9 × 9 = 81.,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,91,765.41,0.00012728,,always_cheap
+calc_subtract_02,63,63,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,89,970.19,0.00012656,,always_cheap
+calc_divide_02,12,144 ÷ 12 = 12,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,96,987.96,0.00012908,,always_cheap
+calc_add_03,62,62,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,84,832.81,0.00012476,,always_cheap
+calc_multiply_03,112,112,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,54,613.45,0.00011396,,always_cheap
+lookup_france,Paris,The capital of France is **Paris**.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,546,63,927.48,0.0001155,,always_cheap
+lookup_japan,Tokyo,Tokyo,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,546,60,849.72,0.00011442,,always_cheap
+lookup_canada,Ottawa,The capital of Canada is Ottawa.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,547,73,845.08,0.00011927,,always_cheap
+lookup_uk,London,The capital of the United Kingdom is London.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,551,63,948.67,0.00011635,,always_cheap
+lookup_india,New Delhi,The capital of India is New Delhi.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,547,86,957.18,0.00012395,,always_cheap
+lookup_italy,Rome,The capital of Italy is Rome.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,546,88,899.91,0.0001245,,always_cheap
+lookup_australia,Canberra,The capital of Australia is Canberra.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,547,63,1178.87,0.00011567,,always_cheap
+lookup_brazil,Brasilia,The capital of Brazil is Brasília.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,547,52,909.63,0.00011171,,always_cheap
+lookup_largest_planet,Jupiter,The largest planet in our Solar System is **Jupiter**.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,544,78,724.39,0.00012056,,always_cheap
+lookup_red_planet,Mars,The red planet is Mars.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,543,82,941.59,0.00012183,,always_cheap
+long_calc_01,3996,148 × 27 = **3996**,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,593,81,867.31,0.00012997,,always_cheap
+long_calc_02,810,810,calculate,"calculate, calculate",2,True,True,True,openai/gpt-oss-20b,942,241,1390.46,0.0002469,,always_cheap
+long_lookup_01,Canberra,The capital city of Australia is **Canberra**.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,581,136,1021.88,0.00014773,,always_cheap
+long_lookup_02,Jane Austen,The author of *Pride and Prejudice* is **Jane Austen**.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,588,104,974.75,0.0001374,,always_cheap
+long_calc_03,479,"**Step 1 – Multiply 36 by 14**  
+\(36 \times 14 = 504\)
+
+**Step 2 – Subtract 25**  
+\(504 - 25 = 479\)
+
+**Final exact number: 479**",calculate,"calculate, calculate",2,True,True,True,openai/gpt-oss-20b,939,247,1127.66,0.00024855,,always_cheap
+multi_tool_japan,Tokyo; 40,"**Capital:** Tokyo  
+**Final number (5 letters × 8):** 40","lookup, calculate","lookup, calculate",2,True,True,True,openai/gpt-oss-20b,936,190,1302.68,0.00022752,,always_cheap
+multi_tool_france,Paris; 45,"- France’s capital: **Paris**  
+- Letter count in “Paris”: **5**  
+- 5 × 9 = **45**","lookup, calculate","lookup, calculate",2,True,True,True,openai/gpt-oss-20b,936,260,2506.99,0.00032507,,always_cheap
+multi_tool_italy,Rome; 44,Rome – 44,"lookup, calculate","lookup, calculate",2,True,True,True,openai/gpt-oss-20b,939,257,2572.98,0.00032361,,always_cheap
+multi_tool_canada,Ottawa; 54,"Ottawa, 54","lookup, calculate","lookup, calculate",2,True,True,True,openai/gpt-oss-20b,941,212,2511.0,0.00030756,,always_cheap
+multi_tool_uk,London; 42,"Capital: London  
+Number of letters: 6  
+6 × 7 = **42**","lookup, calculate","lookup, calculate",2,True,True,True,openai/gpt-oss-20b,946,272,2637.94,0.00033103,,always_cheap

@@ -1,0 +1,78 @@
+task_id,expected_answer,answer,expected_tool,tools_used,tool_steps,answer_correct,expected_tool_used,passed,model,input_tokens,output_tokens,latency_ms,cost_usd,error,policy
+calc_add_01,62,The sum of 38 and 24 is 62.,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,67,2213.84,0.00011864,,router
+calc_subtract_01,69,88 − 19 = 69,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,76,771.96,0.00012188,,router
+calc_multiply_01,391,391,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,82,879.66,0.00012404,,router
+calc_divide_01,25,125 ÷ 5 = **25**,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,89,956.28,0.00012656,,router
+calc_add_02,24,24,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,56,1629.4,0.00011468,,router
+calc_multiply_02,81,81,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,73,1047.23,0.0001208,,router
+calc_subtract_02,63,The result is 63.,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,97,1017.14,0.00012944,,router
+calc_divide_02,12,The result of \(144 \div 12\) is **12**.,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,88,933.07,0.0001262,,router
+calc_add_03,62,The sum of 27 and 35 is **62**.,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,90,1586.03,0.00012692,,router
+calc_multiply_03,112,16 × 7 = 112,calculate,calculate,1,True,True,True,openai/gpt-oss-20b,556,63,1381.96,0.0001172,,router
+lookup_france,Paris,The capital of France is Paris.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,546,77,1775.65,0.00012054,,router
+lookup_japan,Tokyo,The capital of Japan is Tokyo.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,546,110,1097.7,0.00013242,,router
+lookup_canada,Ottawa,Ottawa,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,547,85,2371.72,0.00012359,,router
+lookup_uk,London,The capital of the United Kingdom is **London**.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,551,105,848.35,0.00013147,,router
+lookup_india,New Delhi,The capital of India is **New Delhi**.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,547,63,844.86,0.00011567,,router
+lookup_italy,Rome,The capital of Italy is Rome.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,546,73,833.09,0.0001191,,router
+lookup_australia,Canberra,The capital of Australia is Canberra.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,547,82,886.46,0.00012251,,router
+lookup_brazil,Brasilia,The capital of Brazil is Brasília.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,547,74,673.86,0.00011963,,router
+lookup_largest_planet,Jupiter,The largest planet is **Jupiter**.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,544,75,831.79,0.00011948,,router
+lookup_red_planet,Mars,The red planet is **Mars**.,lookup,lookup,1,True,True,True,openai/gpt-oss-20b,543,127,641.72,0.00013803,,router
+long_calc_01,3996,The product of 148 × 27 is **3996**.,calculate,calculate,1,True,True,True,openai/gpt-oss-120b,593,91,888.34,0.0002603,,router
+long_calc_02,810,The total is **810**.,calculate,"calculate, calculate",2,True,True,True,openai/gpt-oss-120b,942,145,1795.62,0.00041381,,router
+long_lookup_01,Canberra,The capital city of Australia is **Canberra**.,lookup,lookup,1,True,True,True,openai/gpt-oss-120b,581,84,1070.98,0.00025137,,router
+long_lookup_02,Jane Austen,The author of *Pride and Prejudice* is **Jane Austen**.,lookup,lookup,1,True,True,True,openai/gpt-oss-120b,588,117,925.79,0.00027711,,router
+long_calc_03,479,"**Step 1:** 36 × 14 = 504  
+**Step 2:** 504 − 25 = 479  
+
+The final exact number is **479**.",calculate,"calculate, calculate",2,True,True,True,openai/gpt-oss-120b,939,147,1583.25,0.00041424,,router
+multi_tool_japan,Tokyo; 40,"Tokyo ( 5 ‑ ? ) ? … ... ? 
+
+The answer: **Tokyo **............ 
+
+(???... ...
+
+**...**? 
+
+.........
+
+Oops! Looks ?…
+
+Oops……… 
+
+...…
+
+Sorry… ……
+
+...…
+
+Sorry……
+
+…... 
+
+... 
+
+Okay… 
+
+... 
+
+... 
+
+...
+
+
+
+The answer......
+
+The user asked: Look up the capital of Japan, count its letters, then multiply that count by 8. Provide both city and final number.
+
+We got lookup result: ""Tokyo"". Count letters: T o k y o => 5 letters. Multiply 5 by 8 = 40. Provide answer.
+
+We need to be clear and brief.Tokyo – 5 letters × 8 = **40**.","lookup, calculate","lookup, calculate",2,True,True,True,openai/gpt-oss-120b,936,312,1798.43,0.0005304,,router
+multi_tool_france,Paris; 45,"- France’s capital: **Paris**  
+- Number of letters in “Paris”: 5  
+- 5 × 9 = **45**","lookup, calculate","lookup, calculate",2,True,True,True,openai/gpt-oss-120b,936,165,1316.7,0.00042603,,router
+multi_tool_italy,Rome; 44,"The capital of Italy is **Rome**. It has 4 letters, and \(4 \times 11 = 44\).","lookup, calculate","lookup, calculate",2,True,True,True,openai/gpt-oss-120b,939,161,1367.05,0.00042418,,router
+multi_tool_canada,Ottawa; 54,Ottawa – 54.,"lookup, calculate","lookup, calculate",2,True,True,True,openai/gpt-oss-120b,941,194,1311.32,0.00044827,,router
+multi_tool_uk,London; 42,"The capital is **London**. It has 6 letters, and \(6 \times 7 = 42\).","lookup, calculate","lookup, calculate",2,True,True,True,openai/gpt-oss-120b,944,156,1260.12,0.00042228,,router

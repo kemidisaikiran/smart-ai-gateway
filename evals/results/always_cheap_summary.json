@@ -1,0 +1,8 @@
+{
+  "policy": "always_cheap",
+  "tasks_run": 30,
+  "passed": 30,
+  "pass_rate": 1.0,
+  "total_cost_usd": 0.00486714,
+  "average_latency_ms": 1179.71
+}

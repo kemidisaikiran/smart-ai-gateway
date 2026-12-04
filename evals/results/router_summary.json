@@ -1,0 +1,8 @@
+{
+  "policy": "router",
+  "tasks_run": 30,
+  "passed": 30,
+  "pass_rate": 1.0,
+  "total_cost_usd": 0.00633679,
+  "average_latency_ms": 1217.98
+}
