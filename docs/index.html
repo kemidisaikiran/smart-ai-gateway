@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Kemidi Saikiran, backend developer with hands-on Generative AI and Agentic AI projects.">
+  <title>Kemidi Saikiran | AI &amp; Backend Developer</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #142238;
+      --muted: #56677e;
+      --blue: #2864dc;
+      --blue-dark: #1746a2;
+      --sky: #eaf1ff;
+      --line: #dce5f0;
+      --paper: #ffffff;
+      --wash: #f6f8fc;
+      --mint: #bbf7e7;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--wash);
+      color: var(--ink);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--blue-dark); }
+    a:focus-visible { outline: 3px solid #f4b740; outline-offset: 3px; border-radius: 4px; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+    header {
+      padding: 20px 0;
+      background: rgba(255,255,255,.92);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { color:var(--ink); font-weight:800; letter-spacing:.02em; text-decoration:none; }
+    nav { display:flex; gap:22px; flex-wrap:wrap; }
+    nav a { color:var(--muted); font-size:.92rem; font-weight:600; text-decoration:none; }
+    nav a:hover { color:var(--blue); }
+    .hero {
+      overflow:hidden;
+      padding:88px 0 78px;
+      background: radial-gradient(circle at 85% 18%, rgba(187,247,231,.58), transparent 25%),
+                  linear-gradient(135deg, #101f3a 0%, #183c78 58%, #2769de 100%);
+      color:white;
+    }
+    .hero-grid { display:grid; grid-template-columns: minmax(0, 1.5fr) minmax(220px, .75fr); align-items:center; gap:52px; }
+    .eyebrow { margin:0 0 14px; color:#c6d8ff; font-size:.8rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+    h1 { margin:0; font-size:clamp(2.8rem, 7vw, 5rem); line-height:1.03; letter-spacing:-.055em; }
+    .hero h2 { margin:18px 0 16px; color:#dbe8ff; font-size:clamp(1.15rem,2.4vw,1.55rem); font-weight:600; }
+    .hero-copy { max-width:660px; color:#e5edff; font-size:1.08rem; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:28px; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:46px; padding:11px 18px; border:1px solid transparent; border-radius:10px; font-weight:750; text-decoration:none; transition:transform .15s, background .15s; }
+    .button:hover { transform:translateY(-2px); }
+    .button.primary { background:white; color:#183c78; }
+    .button.secondary { border-color:rgba(255,255,255,.48); color:white; background:rgba(255,255,255,.06); }
+    .hero-card { padding:26px; border:1px solid rgba(255,255,255,.2); border-radius:22px; background:rgba(255,255,255,.1); backdrop-filter:blur(8px); }
+    .hero-card .orb { display:grid; place-items:center; width:58px; height:58px; margin-bottom:20px; border-radius:17px; background:var(--mint); color:#143e5c; font-size:1.7rem; font-weight:900; }
+    .hero-card strong { display:block; font-size:1rem; }
+    .hero-card p { margin:6px 0 0; color:#dce8ff; font-size:.94rem; }
+    main { padding:32px 0 70px; }
+    section { scroll-margin-top:24px; margin:0 0 28px; }
+    .section-head { display:flex; align-items:end; justify-content:space-between; gap:16px; margin-bottom:16px; }
+    .section-head h2 { margin:0; font-size:1.7rem; letter-spacing:-.035em; }
+    .section-head p { margin:0; color:var(--muted); }
+    .panel { padding:24px; border:1px solid var(--line); border-radius:18px; background:var(--paper); box-shadow:0 8px 26px rgba(25,49,86,.035); }
+    .about p { max-width:900px; margin:0; color:#34445b; }
+    .skills { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    .skill { padding:19px 20px; border:1px solid var(--line); border-radius:15px; background:var(--paper); }
+    .skill h3 { margin:0 0 7px; font-size:1rem; }
+    .skill p { margin:0; color:var(--muted); font-size:.94rem; }
+    .timeline { display:grid; gap:14px; }
+    .job { padding:21px 23px; border-left:4px solid var(--blue); border-radius:0 14px 14px 0; background:var(--paper); box-shadow:0 7px 22px rgba(25,49,86,.035); }
+    .job-head { display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap; }
+    .job h3 { margin:0; font-size:1.06rem; }
+    .job time { color:var(--muted); font-size:.9rem; font-weight:650; }
+    .job p { margin:8px 0 0; color:#44546a; }
+    .job ul { margin:8px 0 0; padding-left:20px; color:#44546a; }
+    .projects { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .project { display:flex; flex-direction:column; padding:23px; border:1px solid var(--line); border-radius:17px; background:var(--paper); box-shadow:0 8px 24px rgba(25,49,86,.04); }
+    .project.featured { grid-column:1 / -1; border-color:#c8d8fb; background:linear-gradient(130deg,#fff 0%,#f4f7ff 100%); }
+    .project-top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .project h3 { margin:0; font-size:1.17rem; }
+    .tag { padding:4px 9px; border-radius:999px; background:var(--sky); color:#244f9f; font-size:.75rem; font-weight:750; white-space:nowrap; }
+    .project .stack { margin:8px 0 12px; color:var(--muted); font-size:.86rem; font-weight:650; }
+    .project p { margin:0 0 12px; color:#44546a; }
+    .project ul { margin:0 0 15px; padding-left:19px; color:#44546a; }
+    .project-link { align-self:flex-start; margin-top:auto; font-weight:750; text-decoration:none; }
+    .project-link:hover { text-decoration:underline; }
+    .metrics { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:4px 0 15px; }
+    .metric { padding:12px 14px; border:1px solid var(--line); border-radius:12px; background:white; }
+    .metric strong { display:block; color:#183c78; font-size:1.15rem; }
+    .metric span { color:var(--muted); font-size:.8rem; }
+    .education { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+    .education h3 { margin:0 0 5px; font-size:1.02rem; }
+    .education p { margin:0; color:var(--muted); }
+    footer { padding:26px 0; border-top:1px solid var(--line); background:white; color:var(--muted); font-size:.9rem; }
+    .footer-inner { display:flex; justify-content:space-between; gap:15px; flex-wrap:wrap; }
+    @media (max-width:760px) {
+      .nav { align-items:flex-start; flex-direction:column; }
+      nav { gap:14px; }
+      .hero { padding:60px 0; }
+      .hero-grid { grid-template-columns:1fr; gap:28px; }
+      .hero-card { max-width:420px; }
+      .skills,.projects,.education { grid-template-columns:1fr; }
+      .project.featured { grid-column:auto; }
+      .metrics { grid-template-columns:1fr; }
+    }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .button { transition:none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home">KEMIDI SAIKIRAN</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Backend Developer · Generative AI · Agentic AI</p>
+        <h1>Kemidi<br>Saikiran</h1>
+        <h2>Building practical AI applications and reliable backend services.</h2>
+        <p class="hero-copy">Hands-on experience with Python, FastAPI, LLM integrations, RAG, model routing, and tool-using agents, supported by a foundation in C#/.NET and REST APIs.</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/kemidisaikiran/smart-ai-gateway" target="_blank" rel="noopener noreferrer">Explore my AI Gateway</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/saikiran-kemidi-75b5263a5" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Professional focus">
+        <div class="orb" aria-hidden="true">AI</div>
+        <strong>From backend foundations to agentic workflows</strong>
+        <p>Python APIs, model orchestration, retrieval, local tools, and evaluation.</p>
+      </aside>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <section class="about" id="about">
+      <div class="section-head"><h2>About</h2><p>Backend developer focused on applied AI</p></div>
+      <div class="panel"><p>I build and evaluate practical AI and backend projects. My Smart AI Gateway combines a FastAPI service with rule-based model routing, caching, retries, provider fallback, SQLite request telemetry, and an agent that can use calculator and lookup tools. I also have project experience with NLP, retrieval-augmented generation, and vector search.</p></div>
+    </section>
+
+    <section id="skills">
+      <div class="section-head"><h2>Skills</h2></div>
+      <div class="skills">
+        <article class="skill"><h3>Programming &amp; Backend</h3><p>Python, C#, SQL, FastAPI, REST APIs, ASP.NET Core, .NET, Postman</p></article>
+        <article class="skill"><h3>Generative &amp; Agentic AI</h3><p>LLM API integration with Groq, model routing, tool integration, RAG, LangChain, Hugging Face, ChromaDB</p></article>
+        <article class="skill"><h3>Reliability &amp; Evaluation</h3><p>Retries, provider fallback, response caching, SQLite request logging, token/cost/latency metrics, pytest</p></article>
+        <article class="skill"><h3>Data &amp; Machine Learning</h3><p>NLP, Pandas, NumPy, scikit-learn, PyTorch, TensorFlow, LSTM, exploratory data analysis</p></article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="section-head"><h2>Experience</h2></div>
+      <div class="timeline">
+        <article class="job">
+          <div class="job-head"><h3>Backend Developer · Pirnav Software Solutions</h3><time>Jan 2026 – Present</time></div>
+        </article>
+        <article class="job">
+          <div class="job-head"><h3>Data Scientist Intern · Infotact Solutions, Bangalore</h3><time>Apr 2025 – Jun 2025</time></div>
+          <ul><li>Developed an AI-powered task management system using Hugging Face and LangChain.</li><li>Built NLP pipelines that improved task classification accuracy by approximately 30%.</li><li>Implemented ChromaDB vector search and real-time Streamlit dashboards for task tracking.</li></ul>
+        </article>
+        <article class="job">
+          <div class="job-head"><h3>Data Scientist Intern · Cognifyz Technologies</h3><time>Apr 2025 – May 2025</time></div>
+          <p>Performed data preprocessing and exploratory analysis and applied supervised learning techniques to datasets.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-head"><h2>Projects</h2><p>Selected applied AI work</p></div>
+      <div class="projects">
+        <article class="project featured">
+          <div class="project-top"><h3>Smart AI Gateway</h3><span class="tag">Python · FastAPI · Groq</span></div>
+          <p class="stack">LLM model routing · reliability · agent tools · evaluation</p>
+          <ul><li>Built chat and agent API endpoints with rule-based model routing, an exact-prompt response cache, bounded retries, and fallback between models.</li><li>Added calculator and fixed-table lookup tools; logged routing decisions, cache hits, retries, fallback, token counts, latency, estimated cost, and tool steps in SQLite.</li><li>Evaluated router and fixed-model policies on 30 tasks. Each passed 30/30; on this task set, the router cost 26.6% less than always using the stronger model.</li></ul>
+          <div class="metrics" aria-label="Evaluation results"><div class="metric"><strong>30/30</strong><span>Tasks passed by each policy</span></div><div class="metric"><strong>100%</strong><span>Pass rate on the 30-task set</span></div><div class="metric"><strong>−26.6%</strong><span>Router cost vs. always-strong on this set</span></div></div>
+          <a class="project-link" href="https://github.com/kemidisaikiran/smart-ai-gateway" target="_blank" rel="noopener noreferrer">View source code on GitHub</a>
+        </article>
+        <article class="project">
+          <div class="project-top"><h3>RAG-Based Intelligent Q&amp;A</h3><span class="tag">RAG</span></div>
+          <p class="stack">LangChain · Hugging Face · ChromaDB · Streamlit</p>
+          <p>Designed a retrieval-augmented question-answering pipeline with semantic search and a Streamlit interface.</p>
+        </article>
+        <article class="project">
+          <div class="project-top"><h3>Text Generation Using LSTM</h3><span class="tag">NLP</span></div>
+          <p class="stack">Python · LSTM · text generation</p>
+          <p>Built a character-level generation pipeline covering preprocessing, model training, inference, and temperature-based sampling.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="section-head"><h2>Education &amp; Training</h2></div>
+      <div class="education">
+        <article class="panel"><h3>B.Tech, Mechanical Engineering</h3><p>Balaji Institute of Technology and Science · 2024</p></article>
+        <article class="panel"><h3>Data Science Training</h3><p>Quality Thoughts: Analytics, ML, DL, NLP<br>SETWIN: Data Science, Basic to Advanced</p></article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner"><span>© <span id="year">2026</span> Kemidi Saikiran</span><span><a href="https://github.com/kemidisaikiran" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/saikiran-kemidi-75b5263a5" target="_blank" rel="noopener noreferrer">LinkedIn</a></span></div>
+  </footer>
+</body>
+</html>
